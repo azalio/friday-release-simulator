@@ -1,0 +1,19 @@
+{
+  "name": "Friday Release Simulator",
+  "short_name": "Friday Release",
+  "description": "You are the on-call engineer. Balance the team's tension and survive until Monday.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["games", "productivity"],
+  "lang": "ru-RU"
+}

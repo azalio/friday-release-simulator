@@ -1,0 +1,10 @@
+FROM node:24-alpine
+
+RUN apk add --no-cache openssl
+
+WORKDIR /app
+
+# Source code and node_modules are mounted from the host.
+EXPOSE 8080
+
+CMD ["npm", "run", "dev:docker"]

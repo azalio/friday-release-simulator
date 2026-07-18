@@ -1,0 +1,899 @@
+{
+  "_readme": "Final 32 cards. Selection: llm-council (the 3-of-4-model consensus core, every one-off finale, and universally absurd additions recommended by the chairman). Cost/noise deltas were strengthened per verdict item 4. Update: eight cards inspired by anonymized real incident-coordination conversations from result.json replaced five disputed cards.",
+  "cards": [
+    {
+      "id": "c001",
+      "character": "Intern Kirill",
+      "text": "\"I deployed my tiny fix. Well, tiny... I renamed one database column.\" Friday, 5:40 PM.",
+      "left": {
+        "text": "Roll it back immediately",
+        "effects": {
+          "risk": -8,
+          "cost": 0,
+          "noise": 0,
+          "burnout": 6
+        },
+        "next": "c002"
+      },
+      "right": {
+        "text": "\"A column is no big deal\"",
+        "effects": {
+          "risk": 10,
+          "cost": 0,
+          "noise": 0,
+          "burnout": -7
+        },
+        "next": "c002"
+      },
+      "timeMinutes": 180,
+      "tags": ["fri"]
+    },
+    {
+      "id": "c002",
+      "character": "Alert Bot",
+      "text": "The data-integrity check fired 47 times in ten minutes. It had never fired before. Nobody remembers what it checks.",
+      "left": {
+        "text": "Wake up the check's author",
+        "effects": {
+          "risk": -6,
+          "cost": 0,
+          "noise": 0,
+          "burnout": 8
+        }
+      },
+      "right": {
+        "text": "Mute it until Monday",
+        "effects": {
+          "risk": 12,
+          "cost": 0,
+          "noise": 0,
+          "burnout": -8
+        }
+      },
+      "timeMinutes": 270,
+      "tags": ["fri", "chain"]
+    },
+    {
+      "id": "c003",
+      "character": "CTO",
+      "text": "Calls from his country house: \"I saw on the news that somebody went down. Was it us?\" You can hear a barbecue in the background.",
+      "left": {
+        "text": "\"Everything is under control\" (lie)",
+        "effects": {
+          "risk": 5,
+          "cost": 0,
+          "noise": 0,
+          "burnout": -5
+        }
+      },
+      "right": {
+        "text": "Tell the whole truth",
+        "effects": {
+          "risk": -4,
+          "cost": 0,
+          "noise": 0,
+          "burnout": 7
+        }
+      },
+      "timeMinutes": 135,
+      "tags": ["fri"]
+    },
+    {
+      "id": "c005",
+      "character": "CFO",
+      "text": "\"I just received the cloud bill forecast. Is that a typo, or are you mining crypto?\"",
+      "left": {
+        "text": "Shut down excess servers now",
+        "effects": {
+          "risk": 6,
+          "cost": -16,
+          "noise": 0,
+          "burnout": 4
+        }
+      },
+      "right": {
+        "text": "\"It is an investment in reliability\"",
+        "effects": {
+          "risk": -3,
+          "cost": 18,
+          "noise": 0,
+          "burnout": 0
+        }
+      },
+      "timeMinutes": 180,
+      "tags": ["fri", "money"],
+      "weight": 3
+    },
+    {
+      "id": "c009",
+      "character": "Autoscaling",
+      "text": "Traffic spiked overnight, and autoscaling thoughtfully launched two hundred new servers. The traffic came from bots.",
+      "left": {
+        "text": "Shut down everything extra",
+        "effects": {
+          "risk": 5,
+          "cost": -16,
+          "noise": 0,
+          "burnout": 4
+        }
+      },
+      "right": {
+        "text": "Leave them running until Monday",
+        "effects": {
+          "risk": -4,
+          "cost": 22,
+          "noise": 0,
+          "burnout": 0
+        }
+      },
+      "timeMinutes": 270,
+      "tags": ["sat_night", "money"],
+      "weight": 3
+    },
+    {
+      "id": "c020",
+      "character": "Late-night Call",
+      "text": "3:14 AM. The phone rings. Either it is a catastrophe or the CTO forgot about time zones. Both have happened before.",
+      "left": {
+        "text": "Answer the phone",
+        "effects": {
+          "risk": -6,
+          "cost": 0,
+          "noise": 0,
+          "burnout": 9
+        }
+      },
+      "right": {
+        "text": "Call back in the morning",
+        "effects": {
+          "risk": 8,
+          "cost": 0,
+          "noise": 5,
+          "burnout": -15
+        }
+      },
+      "timeMinutes": 90,
+      "tags": ["sat_night"],
+      "weight": 2
+    },
+    {
+      "id": "c027",
+      "character": "Alert Bot",
+      "text": "The background-job queue is growing by a thousand jobs per minute. Someone scheduled a job that creates jobs that create jobs.",
+      "left": {
+        "text": "Stop the entire queue",
+        "effects": {
+          "risk": 8,
+          "cost": -6,
+          "noise": 8,
+          "burnout": 0
+        }
+      },
+      "right": {
+        "text": "Find the nesting-doll job",
+        "effects": {
+          "risk": -6,
+          "cost": 10,
+          "noise": 0,
+          "burnout": 6
+        }
+      },
+      "timeMinutes": 270,
+      "tags": ["sat_night"]
+    },
+    {
+      "id": "c041",
+      "character": "Monitoring",
+      "text": "The monitoring system is down. Now you do not know what else is down. The silence from the alerts is deafening.",
+      "left": {
+        "text": "Restore monitoring first",
+        "effects": {
+          "risk": -8,
+          "cost": 3,
+          "noise": 0,
+          "burnout": 5
+        }
+      },
+      "right": {
+        "text": "Check everything manually on repeat",
+        "effects": {
+          "risk": 5,
+          "cost": 0,
+          "noise": 0,
+          "burnout": 6
+        }
+      },
+      "timeMinutes": 270,
+      "tags": ["sat_night"]
+    },
+    {
+      "id": "c055",
+      "character": "Alert Bot",
+      "text": "SMS notifications went out to every user. Three times each. At night. The message said: \"Test message, please ignore.\"",
+      "left": {
+        "text": "Apologize with a push notification",
+        "effects": {
+          "risk": 0,
+          "cost": 2,
+          "noise": -4,
+          "burnout": 2
+        }
+      },
+      "right": {
+        "text": "Stay quiet and fix the sender",
+        "effects": {
+          "risk": -3,
+          "cost": 0,
+          "noise": 20,
+          "burnout": 3
+        }
+      },
+      "timeMinutes": 180,
+      "tags": ["sat_night", "client"]
+    },
+    {
+      "id": "c018",
+      "character": "Alert Bot",
+      "text": "Log storage is full. The system offers two choices: delete old logs or stop writing new ones. You need the logs for the investigation.",
+      "left": {
+        "text": "Buy more storage and deal with it later",
+        "effects": {
+          "risk": -4,
+          "cost": 20,
+          "noise": 0,
+          "burnout": 0
+        }
+      },
+      "right": {
+        "text": "Delete last year's logs",
+        "effects": {
+          "risk": 6,
+          "cost": -12,
+          "noise": 0,
+          "burnout": 3
+        }
+      },
+      "timeMinutes": 135,
+      "tags": ["sat_night", "money"],
+      "weight": 3
+    },
+    {
+      "id": "c029",
+      "character": "Marketing",
+      "text": "\"Surprise! We launched an ad campaign and expect ten times more visitors tomorrow. You can handle it, right? We already paid for the ads.\"",
+      "left": {
+        "text": "Scale up capacity now",
+        "effects": {
+          "risk": -6,
+          "cost": 20,
+          "noise": 0,
+          "burnout": 5
+        }
+      },
+      "right": {
+        "text": "Enable a waitlist and rate limits",
+        "effects": {
+          "risk": 4,
+          "cost": -6,
+          "noise": 14,
+          "burnout": 0
+        }
+      },
+      "timeMinutes": 270,
+      "tags": ["sat", "money"],
+      "weight": 2
+    },
+    {
+      "id": "c058",
+      "character": "Legal Counsel",
+      "text": "\"The client's contract allows four hours for recovery. Three hours and forty minutes have passed. Penalties start after that. Just a nervous reminder.\"",
+      "left": {
+        "text": "Deploy a temporary workaround",
+        "effects": {
+          "risk": 9,
+          "cost": -6,
+          "noise": -7,
+          "burnout": 4
+        }
+      },
+      "right": {
+        "text": "Fix it properly and accept the penalty",
+        "effects": {
+          "risk": -6,
+          "cost": 20,
+          "noise": 0,
+          "burnout": 0
+        }
+      },
+      "timeMinutes": 180,
+      "tags": ["sat", "money", "client"],
+      "weight": 2
+    },
+    {
+      "id": "c074",
+      "character": "Team Lead",
+      "text": "\"There are two options: a quick hack that will haunt us for years, or the proper fix that takes three days. We have one hour.\"",
+      "left": {
+        "text": "The hack. Future us can suffer",
+        "effects": {
+          "risk": 6,
+          "cost": 0,
+          "noise": -6,
+          "burnout": 0
+        }
+      },
+      "right": {
+        "text": "Start the proper fix and finish one-third",
+        "effects": {
+          "risk": -3,
+          "cost": 0,
+          "noise": 6,
+          "burnout": 5
+        }
+      },
+      "timeMinutes": 180,
+      "tags": ["sat"]
+    },
+    {
+      "id": "c012",
+      "character": "Team Lead",
+      "text": "He went into the woods \"with no signal,\" but sent a voice message: \"If anything goes down, DO NOT TOUCH the load balancer config.\" Something went down.",
+      "left": {
+        "text": "Touch the load balancer config",
+        "effects": {
+          "risk": 15,
+          "cost": 0,
+          "noise": -6,
+          "burnout": 0
+        }
+      },
+      "right": {
+        "text": "Work around it: slower but safer",
+        "effects": {
+          "risk": -5,
+          "cost": 8,
+          "noise": 5,
+          "burnout": 5
+        }
+      },
+      "timeMinutes": 360,
+      "tags": ["sat"]
+    },
+    {
+      "id": "c007",
+      "character": "Customer",
+      "text": "A VIP customer found your CEO's private number and messaged them about \"a tiny bug on the website.\"",
+      "left": {
+        "text": "Fix the tiny bug immediately",
+        "effects": {
+          "risk": 7,
+          "cost": 0,
+          "noise": -8,
+          "burnout": 6
+        }
+      },
+      "right": {
+        "text": "Send the customer a polished reply",
+        "effects": {
+          "risk": 0,
+          "cost": 0,
+          "noise": 10,
+          "burnout": 3
+        }
+      },
+      "timeMinutes": 270,
+      "tags": ["sat", "client"]
+    },
+    {
+      "id": "c079",
+      "character": "Push Notification",
+      "text": "A marketing push saying \"Everything is great, come visit!\" reached a million users at the exact moment of the outage. It was scheduled a month ago. Everyone forgot.",
+      "left": {
+        "text": "Send a correction push",
+        "effects": {
+          "risk": 0,
+          "cost": 2,
+          "noise": -3,
+          "burnout": 2
+        }
+      },
+      "right": {
+        "text": "Pretend it was intentional",
+        "effects": {
+          "risk": 0,
+          "cost": 0,
+          "noise": 19,
+          "burnout": -6
+        }
+      },
+      "timeMinutes": 90,
+      "tags": ["sat", "client", "absurd"],
+      "weight": 2
+    },
+    {
+      "id": "c025",
+      "character": "Certificate",
+      "text": "The security certificate expires Sunday at 11:59 PM. The person who renews it is on vacation. They have the system password.",
+      "left": {
+        "text": "Call them on vacation",
+        "effects": {
+          "risk": -8,
+          "cost": 0,
+          "noise": 0,
+          "burnout": 4
+        }
+      },
+      "right": {
+        "text": "Try to renew it ourselves",
+        "effects": {
+          "risk": 10,
+          "cost": 0,
+          "noise": 0,
+          "burnout": 3
+        }
+      },
+      "timeMinutes": 360,
+      "tags": ["sun"]
+    },
+    {
+      "id": "c038",
+      "character": "Product Manager Nastya",
+      "text": "\"Users found a bug and they LOVE it: the discount applies twice. Fix it and we face outrage. Leave it and we go bankrupt.\"",
+      "left": {
+        "text": "Fix it and face the backlash",
+        "effects": {
+          "risk": 0,
+          "cost": -14,
+          "noise": 18,
+          "burnout": 0
+        }
+      },
+      "right": {
+        "text": "Leave it until Monday",
+        "effects": {
+          "risk": 0,
+          "cost": 24,
+          "noise": -6,
+          "burnout": 0
+        }
+      },
+      "timeMinutes": 180,
+      "tags": ["sun", "money", "client"],
+      "weight": 3
+    },
+    {
+      "id": "c083",
+      "character": "Customer",
+      "text": "An enthusiastic customer found the root cause, wrote a detailed analysis, and proposed a good patch. Accepting it means admitting that a customer fixes bugs faster than you do.",
+      "left": {
+        "text": "Accept the patch and say thanks",
+        "effects": {
+          "risk": -6,
+          "cost": 0,
+          "noise": -5,
+          "burnout": 2
+        }
+      },
+      "right": {
+        "text": "Rewrite the same patch ourselves",
+        "effects": {
+          "risk": 0,
+          "cost": 0,
+          "noise": 8,
+          "burnout": 5
+        }
+      },
+      "timeMinutes": 180,
+      "tags": ["sun", "client", "people"]
+    },
+    {
+      "id": "c098",
+      "character": "Final Push",
+      "text": "Sunday, 11:00 PM. One problem remains. Finish it tonight and die trying, or complete it in the morning and risk missing stand-up.",
+      "left": {
+        "text": "Finish it tonight",
+        "effects": {
+          "risk": -6,
+          "cost": 0,
+          "noise": 0,
+          "burnout": 8
+        }
+      },
+      "right": {
+        "text": "Set an alarm for 6:00 AM",
+        "effects": {
+          "risk": 6,
+          "cost": 0,
+          "noise": 0,
+          "burnout": -11
+        }
+      },
+      "timeMinutes": 270,
+      "tags": ["sun"],
+      "once": true,
+      "weight": 2
+    },
+    {
+      "id": "c037",
+      "character": "Former Developer",
+      "text": "You found the bug's cause. A nearby code comment says: \"Do not touch! It holds everything together. I do not know why. - Dima, 2019.\" Dima left in 2021.",
+      "left": {
+        "text": "Touch it",
+        "effects": {
+          "risk": 13,
+          "cost": 0,
+          "noise": 0,
+          "burnout": 0
+        }
+      },
+      "right": {
+        "text": "Work around it and leave it alone",
+        "effects": {
+          "risk": -4,
+          "cost": 7,
+          "noise": 0,
+          "burnout": 7
+        }
+      },
+      "timeMinutes": 270,
+      "tags": ["sun", "absurd"]
+    },
+    {
+      "id": "c094",
+      "character": "Alert Bot",
+      "text": "While you fixed the main issue, the birthday-message service quietly died. Forty thousand users have birthdays today. So does your CEO.",
+      "left": {
+        "text": "Wish the CEO a happy birthday manually",
+        "effects": {
+          "risk": 3,
+          "cost": 0,
+          "noise": 3,
+          "burnout": 0
+        }
+      },
+      "right": {
+        "text": "Restore the birthday service",
+        "effects": {
+          "risk": -3,
+          "cost": 3,
+          "noise": -4,
+          "burnout": 4
+        }
+      },
+      "timeMinutes": 135,
+      "tags": ["sun", "absurd"]
+    },
+    {
+      "id": "c068",
+      "character": "Retrospective",
+      "text": "Monday, 9:30 AM. The team is alive. Production is alive. The calendar says \"Blameless incident review\" with \"mandatory for everyone\" in parentheses.",
+      "left": {
+        "text": "Prepare an honest timeline",
+        "effects": {
+          "risk": -5,
+          "cost": 0,
+          "noise": 0,
+          "burnout": 5
+        }
+      },
+      "right": {
+        "text": "Improvise from memory",
+        "effects": {
+          "risk": 5,
+          "cost": 0,
+          "noise": 0,
+          "burnout": -5
+        }
+      },
+      "timeMinutes": 90,
+      "tags": ["mon"],
+      "once": true
+    },
+    {
+      "id": "c069",
+      "character": "CTO",
+      "text": "\"By the way, who clicked deploy on Friday evening?\" The chat goes silent. Intern Kirill is typing...",
+      "left": {
+        "text": "Take the blame",
+        "effects": {
+          "risk": 0,
+          "cost": 0,
+          "noise": 0,
+          "burnout": 6
+        }
+      },
+      "right": {
+        "text": "Let Kirill answer for himself",
+        "effects": {
+          "risk": 0,
+          "cost": 0,
+          "noise": 0,
+          "burnout": -3
+        }
+      },
+      "timeMinutes": 90,
+      "tags": ["mon", "people"],
+      "once": true
+    },
+    {
+      "id": "c070",
+      "character": "Intern Kirill",
+      "text": "\"I understand Friday deployments now. Never again. By the way, I wrote a new fix on Sunday. Should I deploy it?\"",
+      "left": {
+        "text": "\"NO\" (with love)",
+        "effects": {
+          "risk": -5,
+          "cost": 0,
+          "noise": 0,
+          "burnout": 2
+        }
+      },
+      "right": {
+        "text": "\"Tuesday. Together. After review.\"",
+        "effects": {
+          "risk": 0,
+          "cost": 0,
+          "noise": 0,
+          "burnout": -2
+        }
+      },
+      "timeMinutes": 90,
+      "tags": ["mon", "people"],
+      "once": true
+    },
+    {
+      "id": "c093",
+      "character": "Calendar",
+      "text": "Monday, 8:45 AM. Stand-up starts in 15 minutes. Production is alive. You are not sure you are. Someone with fascinating hair is staring back from the mirror.",
+      "left": {
+        "text": "Join stand-up as you are",
+        "effects": {
+          "risk": 0,
+          "cost": 0,
+          "noise": 0,
+          "burnout": 3
+        }
+      },
+      "right": {
+        "text": "Keep the camera off",
+        "effects": {
+          "risk": 0,
+          "cost": 0,
+          "noise": 0,
+          "burnout": -10
+        }
+      },
+      "timeMinutes": 90,
+      "tags": ["mon"],
+      "once": true
+    },
+    {
+      "id": "c100",
+      "character": "CTO",
+      "text": "\"Great work this weekend! As a reward, you are now officially in charge of incidents. It is an honor. No, there is no extra pay.\"",
+      "left": {
+        "text": "Accept with dignity",
+        "effects": {
+          "risk": -3,
+          "cost": 0,
+          "noise": 0,
+          "burnout": 6
+        }
+      },
+      "right": {
+        "text": "Negotiate for a day off",
+        "effects": {
+          "risk": 0,
+          "cost": 0,
+          "noise": 0,
+          "burnout": -12
+        }
+      },
+      "timeMinutes": 90,
+      "tags": ["mon", "people"],
+      "once": true
+    },
+    {
+      "id": "c101",
+      "character": "Incident Chat",
+      "text": "Every thirty seconds a new message appears: \"+1,\" \"same here,\" \"confirmed, maps too.\" The list of affected services grows faster than you can read.",
+      "left": {
+        "text": "Maintain an affected-services list",
+        "effects": {
+          "risk": 0,
+          "cost": 0,
+          "noise": -6,
+          "burnout": 5
+        }
+      },
+      "right": {
+        "text": "Fix the root cause; the list can wait",
+        "effects": {
+          "risk": -7,
+          "cost": 0,
+          "noise": 6,
+          "burnout": 0
+        }
+      },
+      "timeMinutes": 180,
+      "tags": ["sat"]
+    },
+    {
+      "id": "c102",
+      "character": "Teammate in Chat",
+      "text": "\"Please fix it. My wife has been unable to leave for the airport for half an hour.\" Technically, that is also a bug report - with the highest priority in his life.",
+      "left": {
+        "text": "Reply personally and help",
+        "effects": {
+          "risk": 0,
+          "cost": 0,
+          "noise": -4,
+          "burnout": 5
+        }
+      },
+      "right": {
+        "text": "\"We are fixing it for everyone\"",
+        "effects": {
+          "risk": 0,
+          "cost": 0,
+          "noise": 7,
+          "burnout": -5
+        }
+      },
+      "timeMinutes": 90,
+      "tags": ["sat", "client"]
+    },
+    {
+      "id": "c103",
+      "character": "Incident Chat",
+      "text": "\"Is anyone posting updates? What is happening? What should service owners do?\" Ninety people are in the chat, but nobody owns status. Everyone is fixing things. Or pretending to.",
+      "left": {
+        "text": "Become the voice of the incident",
+        "effects": {
+          "risk": 4,
+          "cost": 0,
+          "noise": -9,
+          "burnout": 4
+        }
+      },
+      "right": {
+        "text": "Fix quietly; status can wait",
+        "effects": {
+          "risk": -5,
+          "cost": 0,
+          "noise": 15,
+          "burnout": 0
+        }
+      },
+      "timeMinutes": 135,
+      "tags": ["sat"]
+    },
+    {
+      "id": "c104",
+      "character": "Network On-call",
+      "text": "\"Here is an idea: shut down one of the three sites completely and run beautifully on two. It is nighttime, so traffic is low. Probably.\"",
+      "left": {
+        "text": "Run on two sites",
+        "effects": {
+          "risk": 10,
+          "cost": -10,
+          "noise": -6,
+          "burnout": 0
+        }
+      },
+      "right": {
+        "text": "Keep all three and take longer to fix it",
+        "effects": {
+          "risk": -4,
+          "cost": 4,
+          "noise": 5,
+          "burnout": 6
+        }
+      },
+      "timeMinutes": 270,
+      "tags": ["sat_night"],
+      "weight": 3
+    },
+    {
+      "id": "c105",
+      "character": "Incident Chat",
+      "text": "Someone wrote: \"Valera broke it; it will be fixed soon.\" Valera is in the chat. Valera can see this. The review has not even started.",
+      "left": {
+        "text": "\"We are blameless: causes, not names\"",
+        "effects": {
+          "risk": 0,
+          "cost": 0,
+          "noise": 0,
+          "burnout": -7
+        }
+      },
+      "right": {
+        "text": "Everyone figured it out anyway",
+        "effects": {
+          "risk": 4,
+          "cost": 0,
+          "noise": 0,
+          "burnout": 6
+        }
+      },
+      "timeMinutes": 90,
+      "tags": ["sun", "people"]
+    },
+    {
+      "id": "c106",
+      "character": "Chat Veteran",
+      "text": "\"By the way, this service goes down every week from exactly 3:00 to 4:00 PM. It has done that for six months. We are used to it.\" Perfect regularity. Nobody knows why.",
+      "left": {
+        "text": "Find what starts at 3:00 PM",
+        "effects": {
+          "risk": -6,
+          "cost": 0,
+          "noise": 0,
+          "burnout": 5
+        }
+      },
+      "right": {
+        "text": "We survived six months; we can survive more",
+        "effects": {
+          "risk": 8,
+          "cost": 0,
+          "noise": 4,
+          "burnout": -7
+        }
+      },
+      "timeMinutes": 180,
+      "tags": ["sun", "absurd"],
+      "weight": 2
+    },
+    {
+      "id": "c107",
+      "character": "PR Team",
+      "text": "The incident is closed. Now you need to notify users. The team's draft says: \"It will not happen again. Details will follow in the ticket.\" You never found the cause, though.",
+      "left": {
+        "text": "\"It will not happen again\" (probably)",
+        "effects": {
+          "risk": 6,
+          "cost": 0,
+          "noise": -6,
+          "burnout": 0
+        }
+      },
+      "right": {
+        "text": "Be honest: \"We are investigating the cause\"",
+        "effects": {
+          "risk": -3,
+          "cost": 0,
+          "noise": 5,
+          "burnout": 2
+        }
+      },
+      "timeMinutes": 135,
+      "tags": ["mon", "client"]
+    },
+    {
+      "id": "c108",
+      "character": "Incident Chat",
+      "text": "In the middle of the global fire, a message arrives: \"The prize wheel on the home page is down too.\" Compared with everything else, it is almost touching.",
+      "left": {
+        "text": "\"Acknowledged, added to the queue\" (at the end)",
+        "effects": {
+          "risk": 0,
+          "cost": 0,
+          "noise": 5,
+          "burnout": -6
+        }
+      },
+      "right": {
+        "text": "Restore it quickly for a small win",
+        "effects": {
+          "risk": 3,
+          "cost": 0,
+          "noise": -4,
+          "burnout": 4
+        }
+      },
+      "timeMinutes": 90,
+      "tags": ["sat", "absurd"]
+    }
+  ]
+}

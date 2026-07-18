@@ -1,0 +1,242 @@
+[
+  {
+    "author": "Anton",
+    "emoji": "👨‍💻",
+    "text": "Team, who saw the latest commit to main?",
+    "tags": ["fri"]
+  },
+  {
+    "author": "Maria",
+    "emoji": "👩‍🔧",
+    "text": "CI is green. Ship it!",
+    "tags": ["fri"]
+  },
+  {
+    "author": "Sergey",
+    "emoji": "👨‍💼",
+    "text": "Deployment started. Pray.",
+    "tags": ["fri"]
+  },
+  {
+    "author": "Elena",
+    "emoji": "👩‍💻",
+    "text": "Why did the metrics drop?",
+    "tags": ["fri"]
+  },
+  {
+    "author": "Dmitry",
+    "emoji": "🧑‍💻",
+    "text": "It worked in testing...",
+    "tags": ["fri"]
+  },
+  {
+    "author": "Olga",
+    "emoji": "👩‍🏫",
+    "text": "Monitoring is quiet, but I have a bad feeling.",
+    "tags": ["fri", "sat_night"]
+  },
+  {
+    "author": "Alexey",
+    "emoji": "🧑‍🔧",
+    "text": "Hooray, the release is out!...",
+    "tags": ["fri"]
+  },
+  {
+    "author": "Anton",
+    "emoji": "👨‍💻",
+    "text": "Everything is going to plan. We can go home.",
+    "tags": ["fri"]
+  },
+  {
+    "author": "Natalia",
+    "emoji": "👩‍💼",
+    "text": "I suspect the new database schema.",
+    "tags": ["fri", "sat_night"]
+  },
+  {
+    "author": "Ivan",
+    "emoji": "🧑‍🚀",
+    "text": "Looking at the dashboards. Something is odd.",
+    "tags": ["fri", "sat_night"]
+  },
+  {
+    "author": "Pavel",
+    "emoji": "👨‍🚀",
+    "text": "Does anyone know the production server password?",
+    "tags": ["sat_night"]
+  },
+  {
+    "author": "Ksenia",
+    "emoji": "👩‍🎤",
+    "text": "Maybe we should just roll back?",
+    "tags": ["sat_night"]
+  },
+  {
+    "author": "Roman",
+    "emoji": "🧑‍🏭",
+    "text": "The logs say the problem runs deeper.",
+    "tags": ["sat_night"]
+  },
+  {
+    "author": "Tatiana",
+    "emoji": "👩‍🔬",
+    "text": "We need access, and the admin is asleep.",
+    "tags": ["sat_night"]
+  },
+  {
+    "author": "Mikhail",
+    "emoji": "👨‍🍳",
+    "text": "Pizza is on me. What does everyone want?",
+    "tags": ["sat_night"]
+  },
+  {
+    "author": "Dmitry",
+    "emoji": "🧑‍💻",
+    "text": "Found it! The nginx config is wrong.",
+    "tags": ["sat_night", "sat"]
+  },
+  {
+    "author": "Anna",
+    "emoji": "👩‍🎓",
+    "text": "Why do we not have an alert for this case?",
+    "tags": ["sat_night", "sat"]
+  },
+  {
+    "author": "Yulia",
+    "emoji": "👩‍💼",
+    "text": "Where is the kill switch? Oh, there it is...",
+    "tags": ["sat_night"]
+  },
+  {
+    "author": "Sergey",
+    "emoji": "👨‍💼",
+    "text": "I wrote a fix and am testing it locally.",
+    "tags": ["sat"]
+  },
+  {
+    "author": "Maria",
+    "emoji": "👩‍🔧",
+    "text": "Code review: I would do it differently.",
+    "tags": ["sat"]
+  },
+  {
+    "author": "Elena",
+    "emoji": "👩‍💻",
+    "text": "We need more tests before deployment.",
+    "tags": ["sat"]
+  },
+  {
+    "author": "Alexey",
+    "emoji": "🧑‍🔧",
+    "text": "Who is on call Sunday?",
+    "tags": ["sat"]
+  },
+  {
+    "author": "Olga",
+    "emoji": "👩‍🏫",
+    "text": "The problem is intermittent.",
+    "tags": ["sat", "sun"]
+  },
+  {
+    "author": "Ivan",
+    "emoji": "🧑‍🚀",
+    "text": "Does anyone here know Kubernetes?",
+    "tags": ["sat"]
+  },
+  {
+    "author": "Roman",
+    "emoji": "🧑‍🏭",
+    "text": "Could it be DNS? Or the proxy?",
+    "tags": ["sat"]
+  },
+  {
+    "author": "Pavel",
+    "emoji": "👨‍🚀",
+    "text": "I think I found the root cause.",
+    "tags": ["sun"]
+  },
+  {
+    "author": "Tatiana",
+    "emoji": "👩‍🔬",
+    "text": "How long have we been here? Twelve hours?",
+    "tags": ["sun"]
+  },
+  {
+    "author": "Anton",
+    "emoji": "👨‍💻",
+    "text": "We need to revisit the SLA.",
+    "tags": ["sun"]
+  },
+  {
+    "author": "Natalia",
+    "emoji": "👩‍💼",
+    "text": "Why did we miss this in code review?",
+    "tags": ["sun"]
+  },
+  {
+    "author": "Mikhail",
+    "emoji": "👨‍🍳",
+    "text": "The patch is ready, but I am afraid to deploy it.",
+    "tags": ["sun"]
+  },
+  {
+    "author": "Ksenia",
+    "emoji": "👩‍🎤",
+    "text": "Is it just me, or is production slow?",
+    "tags": ["sat_night", "sun"]
+  },
+  {
+    "author": "Dmitry",
+    "emoji": "🧑‍💻",
+    "text": "I cannot taste the coffee anymore.",
+    "tags": ["sun"]
+  },
+  {
+    "author": "Anna",
+    "emoji": "👩‍🎓",
+    "text": "Load is down. We can breathe again.",
+    "tags": ["sun", "mon"]
+  },
+  {
+    "author": "Yulia",
+    "emoji": "👩‍💼",
+    "text": "Monday. Everyone join the retrospective.",
+    "tags": ["mon"]
+  },
+  {
+    "author": "Sergey",
+    "emoji": "👨‍💼",
+    "text": "Writing the postmortem.",
+    "tags": ["mon"]
+  },
+  {
+    "author": "Maria",
+    "emoji": "👩‍🔧",
+    "text": "We need a test for this case.",
+    "tags": ["mon"]
+  },
+  {
+    "author": "Elena",
+    "emoji": "👩‍💻",
+    "text": "Good news: production survived!",
+    "tags": ["mon"]
+  },
+  {
+    "author": "Ivan",
+    "emoji": "🧑‍🚀",
+    "text": "Added a task to the backlog.",
+    "tags": ["mon"]
+  },
+  {
+    "author": "Alexey",
+    "emoji": "🧑‍🔧",
+    "text": "Do not forget to update the runbook.",
+    "tags": ["fri", "sat", "sun"]
+  },
+  {
+    "author": "Olga",
+    "emoji": "👩‍🏫",
+    "text": "Retrospective at 10:00. Do not be late.",
+    "tags": ["mon"]
+  }
+]
